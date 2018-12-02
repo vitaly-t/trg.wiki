@@ -1,7 +1,6 @@
 Things to do:
 
 * Add generator `byte` to generate hex strings in lower case.
-Example
 ```js
 byte`0x${1},${12}`;
 //=> 0x01,0x02,...0x0F
