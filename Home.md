@@ -1,5 +1,7 @@
 Things to do:
 
-* Add generators `lowerHex` + `upperHex`, to generate hex strings in lower or upper cases.
+* Add generators `hexLower` + `hexUpper`, to generate hex strings in lower or upper cases.
+* Add `randomInt`, with the third integer being the total number of entries
+* Add `randomHexLower` + `randomHexUpper`
 
 
